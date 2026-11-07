@@ -5,7 +5,7 @@
 }
 
 body {
-    font-family: Tahoma, Arial, sans-serif;
+    font-family: 'Segoe UI',Candara, sans-serif;
     background-color: #f4f7f6;
     color: #333;
     line-height: 1.8;
@@ -257,57 +257,88 @@ header h1 {
         gap: 15px;
     }
 }
-    /* کادر کلی بخش پروژه‌ها هم‌عرض با ۳ ستون بالایی */
-    .projects-section {
-        width: 92%;
-        max-width: 1440px;
-        margin: 0 auto 30px auto;
-    }
 
-    /* چیدن کارت‌های پروژه کنار هم در ۳ ستون مساوی */
-    .projects-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 20px;
-    }
+/* کادر کلی بخش پروژه‌ها هم‌عرض با ۳ ستون بالایی */
+.projects-section {
+    width: 92%;
+    max-width: 1440px;
+    margin: 0 auto 30px auto;
+}
 
-    .project-card {
-        background-color: #f8fafc;
-        border-left: 4px solid #38bdf8;
-        padding: 18px;
-        border-radius: 8px;
-        transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
+/* چیدن کارت‌های پروژه کنار هم در ۳ ستون مساوی */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
 
-    .project-card:hover {
-        transform: translateY(-4px);
-        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
-    }
+.project-card {
+    background-color: #f8fafc;
+    border-left: 4px solid #38bdf8;
+    padding: 18px;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
 
-    .project-card h4 {
-        color: #0f172a;
-        margin-bottom: 8px;
-    }
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
 
-    .project-card p {
-        font-size: 14px;
-        margin-bottom: 12px;
-    }
+.project-card h4 {
+    color: #0f172a;
+    margin-bottom: 8px;
+}
 
-    .tech-tag {
-        display: inline-block;
-        background-color: #e0f2fe;
-        color: #0369a1;
-        font-size: 12px;
-        padding: 4px 10px;
-        border-radius: 12px;
-        margin-right: 6px;
-        font-weight: bold;
-    }
+.project-card p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
 
-    #contact,
-    footer section {
-        width: 95%;
-        padding: 20px;
-    }
+.tech-tag {
+    display: inline-block;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    margin-right: 6px;
+    font-weight: bold;
+}
+
+#contact,
+footer section {
+    width: 95%;
+    padding: 20px;
+}
+/* ۱. پس‌زمینه گرادینت (طیف رنگی) برای هدر بالای سایت */
+header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* ۲. افزودن نقطه‌های دایره‌ای آبی روی خط تایم‌لاین Roadmap */
+.roadmap-list li {
+    position: relative;
+    margin-bottom: 14px;
+}
+
+.roadmap-list li::before {
+    content: "";
+    position: absolute;
+    left: -17px; /* قرار گرفتن نقطه دقیقاً روی خط عمودی */
+    top: 5px;
+    width: 8px;
+    height: 8px;
+    background-color: #38bdf8;
+    border-radius: 50%;
+}
+
+/* ۳. هاله آبی ملایم وقتی کاربر داخل کادرهای فرم کلیک می‌کند */
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
 }
