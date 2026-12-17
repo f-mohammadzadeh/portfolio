@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Admin Login</h1>
+        <p><a href="/" style="color: #38bdf8; text-decoration: none;">← Back to Portfolio</a></p>
+    </header>
+
+    <main style="max-width: 450px; margin: 50px auto; padding: 0 20px;">
+        <section>
+            <h2>Enter Password</h2>
+
+            {% if error %}
+                <p style="background-color: #fee2e2; color: #991b1b; padding: 10px; border-radius: 6px; margin-bottom: 12px;">
+                    {{ error }}
+                </p>
+            {% endif %}
+
+            <form action="/login" method="POST" style="margin: 15px 0;">
+                <label for="password">Admin Password</label>
+                <input type="password" id="password" name="password" placeholder="Enter password..." required>
+                <button type="submit">Login</button>
+            </form>
+        </section>
+    </main>
+
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark-mode');
+        }
+    </script>
+
+</body>
+</html>

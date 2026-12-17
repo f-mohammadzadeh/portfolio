@@ -342,3 +342,142 @@ input:focus, textarea:focus {
     border-color: #38bdf8;
     box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
 }
+
+/* استایل صفحه مدیریت پیام‌ها */
+.messages-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.messages-table th,
+.messages-table td {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.messages-table th {
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    padding: 6px 14px;
+    font-size: 13px;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
+
+/* موقعیت‌دهی هدر برای قرار گرفتن منو در گوشه بالا سمت راست */
+header {
+    position: relative;
+}
+
+.dropdown {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    text-align: left;
+}
+
+.drop-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #e2e8f0;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.drop-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* کادر بازشوی زیر دکمه Menu */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    right: 0;
+    margin-top: 8px;
+    background-color: #ffffff;
+    min-width: 170px;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    z-index: 100;
+}
+
+.dropdown-content.show {
+    display: flex;
+    flex-direction: column;
+}
+
+.dropdown-content a,
+.dropdown-content button {
+    width: 100%;
+    padding: 10px 14px;
+    text-align: left;
+    background: none;
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 0;
+}
+
+.dropdown-content a:hover,
+.dropdown-content button:hover {
+    background-color: #f1f5f9;
+    color: #0284c7;
+}
+
+/* رنگ‌های حالت شب (Dark Mode) */
+body.dark-mode {
+    background-color: #0f172a;
+    color: #e2e8f0;
+}
+
+body.dark-mode .card,
+body.dark-mode section {
+    background-color: #1e293b;
+    color: #e2e8f0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode h2,
+body.dark-mode .card h3,
+body.dark-mode .roadmap-list strong,
+body.dark-mode .project-card h4 {
+    color: #f8fafc;
+}
+
+body.dark-mode .project-card {
+    background-color: #0f172a;
+}
+
+body.dark-mode .roadmap-list span {
+    color: #94a3b8;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #0f172a;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+/* رنگ‌های جدول پیام‌ها در حالت شب */
+body.dark-mode .messages-table th {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+body.dark-mode .messages-table td {
+    border-bottom-color: #334155;
+    color: #e2e8f0;
+}
