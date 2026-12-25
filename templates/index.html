@@ -4,232 +4,358 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> My Portfolio </title>
-    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+    <title>Fatemeh Mohammadzadeh — Python & AI Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
 </head>
 
 <body>
+    <div class="portfolio-shell">
 
-    <header>
+        <!-- ستون سمت چپ (ثابت روی دسکتاپ) -->
+        <aside class="sticky-sidebar">
+            <div class="sidebar-top">
+                <div class="avatar-wrap">
+                    <img src="/static/Profile.jpeg" alt="Fatemeh Mohammadzadeh" class="profile-img">
+                </div>
 
-        <!-- منوی کشویی گوشه بالا سمت راست -->
-        <div class="dropdown">
-            <button type="button" class="drop-btn" id="menu-btn">⚙️ Menu ▾</button>
-            <div class="dropdown-content" id="dropdown-menu">
-                <a href="/messages">🔐 Admin Panel</a>
-                <button type="button" id="theme-toggle">🌙 Dark Mode</button>
-            </div>
-        </div>
+                <h1 class="brand-name">FATEMEH MOHAMMADZADEH</h1>
+                <p class="brand-role">Python Developer &amp; Aspiring AI Engineer</p>
 
-        <nav>
-            <ul>
-                <li><a href="#about"> About Me </a></li>
-                <li><a href="#skills"> My Skills </a></li>
-            </ul>
-        </nav>
-        <h1> Fatemeh Mohammadzadeh </h1>
-        <p> Python Developer | Aspiring AI Engineer </p>
+                <p class="brand-bio">
+                    Computer Engineering graduate building practical Python &amp; SQL software solutions while progressing toward Machine Learning and Production AI.
+                </p>
 
-    </header>
-
-    <div class="Layout_Container"> <!-- این div هر سه ستون چپ، وسط و راست را کنار هم نگه می‌دارد -->
-        <aside class="sidebar">
-            <div class="card Profile-card">
-                <img src="/static/Profile.jpeg" alt="Fatemeh Mohammadzadeh" class="profile-img" width="200"
-                    height="200">
-                <h3>Profile Info</h3>
-                <p><strong>Role:</strong>Junior Python Developer</p>
-                <p><strong>Focus: </strong>AI & Machine Learning</p>
-                <p><strong>Status:</strong>Open To Work</p>
-                <p><strong>LinkedIn:</strong><a
-                        href="https://www.linkedin.com/in/fatemeh-mohammadzadeh-4505a7270">LinkedIn.com/Fatemeh</a></p>
-                <p><strong>Github:</strong><a href="https://github.com/f-mohammadzadeh">github.com/Fatemeh</a></p>
-            </div>
-
-            <div class="card">
-                <h3>Languages</h3>
-                <p>Persian (Native)</p>
-                <p>English (Professional)</p>
-            </div>
-
-            <div class="card">
-                <h3>Education</h3>
-                <p><strong>B.Sc. in Computer Engineering</strong></p>
+                <nav class="side-nav" aria-label="Main navigation">
+                    <a href="#about" class="nav-link active">
+                        <span class="nav-num">01</span>
+                        <span class="nav-line"></span>
+                        <span class="nav-label">ABOUT</span>
+                    </a>
+                    <a href="#skills" class="nav-link">
+                        <span class="nav-num">02</span>
+                        <span class="nav-line"></span>
+                        <span class="nav-label">SKILLS</span>
+                    </a>
+                    <a href="#projects" class="nav-link">
+                        <span class="nav-num">03</span>
+                        <span class="nav-line"></span>
+                        <span class="nav-label">PROJECTS</span>
+                    </a>
+                    <a href="#roadmap" class="nav-link">
+                        <span class="nav-num">04</span>
+                        <span class="nav-line"></span>
+                        <span class="nav-label">ROADMAP</span>
+                    </a>
+                    <a href="#contact" class="nav-link">
+                        <span class="nav-num">05</span>
+                        <span class="nav-line"></span>
+                        <span class="nav-label">CONTACT</span>
+                    </a>
+                </nav>
             </div>
 
+            <div class="sidebar-bottom">
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    <span>Open to Work · Junior Python / AI</span>
+                </div>
+
+                <div class="sidebar-links">
+                    <a href="https://github.com/f-mohammadzadeh" target="_blank" rel="noopener noreferrer" class="icon-link">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/fatemeh-mohammadzadeh-4505a7270" target="_blank" rel="noopener noreferrer" class="icon-link">LinkedIn ↗</a>
+                    <a href="/messages" class="icon-link">Admin</a>
+                    <button type="button" id="theme-toggle" class="theme-toggle-btn">☀️ Light</button>
+                </div>
+            </div>
         </aside>
 
+        <!-- ستون سمت راست (محتوای اصلی اسکرول‌شونده) -->
+        <main class="content-area">
 
+            <!-- 01. OVERVIEW / ABOUT -->
+            <section id="about" class="content-section">
+                <p class="section-kicker">[ 01 / OVERVIEW ]</p>
+                <h2 class="hero-headline">
+                    Building practical software today, engineering intelligent systems for tomorrow.
+                </h2>
+                <p class="lead-text">
+                    I'm a Python developer interested in Artificial Intelligence and Machine Learning. I enjoy learning new technologies, building practical projects, and exploring how software can solve real-world problems. Currently, I'm expanding my knowledge in programming, data analysis, and AI development, one project at a time.
+                </p>
 
-        <main>
-            <section id="about">
-                <h2> About Me </h2>
-                <p> I'm a Python developer interested in Artificial Intelligence and Machine Learning.
-
-                    I enjoy learning new technologies, building practical projects, and exploring how software can solve
-                    real-world problems.
-
-                    Currently, I'm expanding my knowledge in programming, data analysis, and AI development, one project
-                    at a time.
-
-                    This portfolio is a collection of my learning journey, experiments, and projects.</p>
+                <div class="meta-strip">
+                    <div class="meta-item">
+                        <span class="meta-value">B.Sc.</span>
+                        <span class="meta-label">Computer Engineering</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-value">Python · SQL</span>
+                        <span class="meta-label">Core Backend Stack</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-value">FA / EN</span>
+                        <span class="meta-label">Persian &amp; Professional English</span>
+                    </div>
+                </div>
             </section>
 
-            <section id="skills">
-                <h2> Programming</h2>
-                <ul class="skill-list">
-                    <li>Python</li>
-                    <li>SQL</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                </ul>
+            <!-- 02. SKILLS -->
+            <section id="skills" class="content-section">
+                <p class="section-kicker">[ 02 / SKILLS &amp; EXPERTISE ]</p>
+                <h3 class="section-title">Core Technologies</h3>
 
-                <h2>AI & Data</h2>
-                <ul class="skill-list">
-                    <li>Machine Learning</li>
-                    <li>Data Analysis</li>
-                </ul>
+                <div class="skills-matrix">
+                    <div class="skill-row">
+                        <span class="skill-cat">Programming</span>
+                        <div class="skill-pills">
+                            <span class="pill">Python</span>
+                            <span class="pill">SQL</span>
+                            <span class="pill">SQLite</span>
+                            <span class="pill">Flask</span>
+                            <span class="pill">HTML5</span>
+                            <span class="pill">CSS3</span>
+                        </div>
+                    </div>
 
-                <h2>Other</h2>
-                <ul class="skill-list">
-                    <li>Software Testing</li>
-                    <li>Technical Documentation</li>
-                    <li>Troubleshooting</li>
+                    <div class="skill-row">
+                        <span class="skill-cat">AI &amp; Data</span>
+                        <div class="skill-pills">
+                            <span class="pill">Machine Learning</span>
+                            <span class="pill">Data Analysis</span>
+                            <span class="pill">Linear Regression</span>
+                        </div>
+                    </div>
 
-                </ul>
+                    <div class="skill-row">
+                        <span class="skill-cat">Engineering</span>
+                        <div class="skill-pills">
+                            <span class="pill">Git &amp; GitHub</span>
+                            <span class="pill">Software Testing</span>
+                            <span class="pill">Technical Documentation</span>
+                            <span class="pill">Troubleshooting</span>
+                        </div>
+                    </div>
+                </div>
             </section>
+
+            <!-- 03. FEATURED PROJECTS -->
+            <section id="projects" class="content-section">
+                <p class="section-kicker">[ 03 / FEATURED PROJECTS ]</p>
+                <h3 class="section-title">Selected Work &amp; Practice</h3>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <span class="project-index">01 / MACHINE LEARNING</span>
+                        <h4>Car Price Prediction</h4>
+                        <p>
+                            Educational machine learning project using Python and Linear Regression to analyze vehicle features and predict market prices from structured data.
+                        </p>
+                        <div class="project-tags">
+                            <span class="mono-tag">python</span>
+                            <span class="mono-tag">machine-learning</span>
+                            <span class="mono-tag">regression</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/f-mohammadzadeh" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <span class="project-index">02 / FULL-STACK WEB</span>
+                        <h4>Personal Portfolio &amp; Admin Platform</h4>
+                        <p>
+                            Full-stack personal website built from scratch with Flask, SQLite, responsive CSS, persistent Dark/Light themes, and a password-protected Admin Panel.
+                        </p>
+                        <div class="project-tags">
+                            <span class="mono-tag">python</span>
+                            <span class="mono-tag">flask</span>
+                            <span class="mono-tag">sqlite</span>
+                            <span class="mono-tag">html/css</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/f-mohammadzadeh/portfolio" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 04. AI ENGINEERING ROADMAP -->
+            <section id="roadmap" class="content-section">
+                <p class="section-kicker">[ 04 / AI ENGINEERING ROADMAP ]</p>
+                <h3 class="section-title">From Programming Foundations to Production AI</h3>
+
+                <div class="timeline">
+                    <div class="timeline-item done">
+                        <span class="timeline-step">STAGE 01</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Programming Foundations</h4>
+                            <p>Python · OOP · Data Structures · Algorithms</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item done">
+                        <span class="timeline-step">STAGE 02</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Database &amp; Version Control</h4>
+                            <p>SQL · PostgreSQL · SQLite · Git · GitHub</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item active">
+                        <span class="timeline-step">STAGE 03</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Mathematics &amp; Statistics</h4>
+                            <p>Linear Algebra · Probability · Statistics · Calculus</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-step">STAGE 04</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Data Analysis &amp; Processing</h4>
+                            <p>NumPy · Pandas · Matplotlib · Data Visualization</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-step">STAGE 05</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Machine Learning</h4>
+                            <p>Scikit-learn · Supervised &amp; Unsupervised Learning · Evaluation</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-step">STAGE 06</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Deep Learning</h4>
+                            <p>Neural Networks · PyTorch · TensorFlow</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-step">STAGE 07</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Natural Language Processing</h4>
+                            <p>NLP · Transformers · Hugging Face</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-step">STAGE 08</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Generative AI &amp; LLMs</h4>
+                            <p>LLMs · Prompt Engineering · Embeddings · RAG · Fine-tuning</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-step">STAGE 09</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>AI Application Development</h4>
+                            <p>FastAPI · Flask · REST APIs · Docker · AI Agents</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-step">STAGE 10</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-body">
+                            <h4>Deployment &amp; MLOps</h4>
+                            <p>Cloud Computing · Model Deployment · CI/CD · Model Monitoring</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 05. CONTACT -->
+            <section id="contact" class="content-section">
+                <p class="section-kicker">[ 05 / CONTACT ]</p>
+                <h3 class="section-title">Get In Touch</h3>
+                <p class="contact-intro">
+                    Interested in collaborating, discussing Python/AI projects, or junior engineering opportunities? Send a message directly below.
+                </p>
+
+                {% if success_message %}
+                    <div class="alert-success">
+                        {{ success_message }}
+                    </div>
+                {% endif %}
+
+                <form action="/contact" method="POST" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Send Message →</button>
+                </form>
+            </section>
+
         </main>
-
-        <aside class="sidebar">
-            <div class="card">
-                <h3>My AI Engineer Roadmap</h3>
-                <p class="roadmap-subtitle">From Programming Foundations to Production AI</p>
-
-                <ul class="roadmap-list">
-                    <li>
-                        <strong>1. Programming Foundations</strong>
-                        <span>Python · OOP · Data Structures · Algorithms</span>
-                    </li>
-                    <li>
-                        <strong>2. Database & Version Control</strong>
-                        <span>SQL · PostgreSQL · Git · GitHub</span>
-                    </li>
-                    <li>
-                        <strong>3. Mathematics & Statistics</strong>
-                        <span>Linear Algebra · Probability · Statistics · Calculus</span>
-                    </li>
-                    <li>
-                        <strong>4. Data Analysis & Processing</strong>
-                        <span>NumPy · Pandas · Matplotlib · Data Visualization</span>
-                    </li>
-                    <li>
-                        <strong>5. Machine Learning</strong>
-                        <span>Scikit-learn · Supervised & Unsupervised Learning · Evaluation</span>
-                    </li>
-                    <li>
-                        <strong>6. Deep Learning</strong>
-                        <span>Neural Networks · PyTorch · TensorFlow</span>
-                    </li>
-                    <li>
-                        <strong>7. Natural Language Processing</strong>
-                        <span>NLP · Transformers · Hugging Face</span>
-                    </li>
-                    <li>
-                        <strong>8. Generative AI & LLMs</strong>
-                        <span>LLMs · Prompt Engineering · Embeddings · RAG · Fine-tuning</span>
-                    </li>
-                    <li>
-                        <strong>9. AI Application Development</strong>
-                        <span>FastAPI · Flask · REST APIs · Docker · AI Agents</span>
-                    </li>
-                    <li>
-                        <strong>10. Deployment & MLOps</strong>
-                        <span>Cloud Computing · Model Deployment · CI/CD · Model Monitoring</span>
-                    </li>
-                </ul>
-            </div>
-
-        </aside>
     </div>
 
-    <!-- بخش جدید پروژه‌ها: بین ۳ ستون بالا و فوتر -->
-    <section id="projects" class="projects-section">
-        <h2>Projects & Practice</h2>
-        <div class="projects-grid">
-
-            <div class="project-card">
-                <h4>Car Price Prediction</h4>
-                <p>Educational project using Python and Linear Regression to predict car prices from data.</p>
-                <span class="tech-tag">Python</span>
-                <span class="tech-tag">Machine Learning</span>
-            </div>
-
-            <div class="project-card">
-                <h4>Personal Portfolio Website (In Progress)</h4>
-                <p>A personal website built to showcase my skills, projects, and learning journey.</p>
-                <span class="tech-tag">HTML</span>
-                <span class="tech-tag">CSS</span>
-            </div>
-
-        </div>
-    </section>
-
-    <footer>
-        <section id="contact">
-            <h2>Contact Me</h2>
-            {%if success_message%}
-            <p style="background-color: #dcfce7; color: #166534; padding: 12px;
-             border-radius: 6px; text-align: center; font-weight: bold;">
-                {{success_message}}
-            </p>
-            {%endif%}
-
-            <form action="{{ url_for('contact') }}" method="POST">
-                <label for="name">Name</label>
-                <input type="text" id="name" name="name" placeholder="Enter your name" required>
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="@gmail.com" required>
-                <label for="message">Message</label>
-                <textarea type="text" id="message" name="message" placeholder="type your message" required></textarea>
-                <button type="submit">Send message</button>
-
-            </form>
-
-        </section>
-
-        
-    </footer>
-
     <script>
-        const menuBtn = document.getElementById('menu-btn');
-        const dropdownMenu = document.getElementById('dropdown-menu');
         const toggleBtn = document.getElementById('theme-toggle');
 
-        // ۱. اگر قبلاً حالت شب انتخاب شده بوده، همین که صفحه باز شد اعمالش کن
-        if (localStorage.getItem('theme') === 'dark') {
-            document.body.classList.add('dark-mode');
-            toggleBtn.textContent = '☀️ Light Mode';
+        if (localStorage.getItem('theme') === 'light') {
+            document.body.classList.add('light-mode');
+            toggleBtn.textContent = '🌙 Dark';
         }
 
-        // ۲. باز و بسته کردن منوی کشویی
-        menuBtn.addEventListener('click', () => {
-            dropdownMenu.classList.toggle('show');
-        });
-
-        // ۳. تغییر حالت شب/روز و ذخیره انتخاب در حافظه مرورگر
         toggleBtn.addEventListener('click', () => {
-            document.body.classList.toggle('dark-mode');
-            if (document.body.classList.contains('dark-mode')) {
-                localStorage.setItem('theme', 'dark');
-                toggleBtn.textContent = '☀️ Light Mode';
-            } else {
+            document.body.classList.toggle('light-mode');
+            if (document.body.classList.contains('light-mode')) {
                 localStorage.setItem('theme', 'light');
-                toggleBtn.textContent = '🌙 Dark Mode';
+                toggleBtn.textContent = '🌙 Dark';
+            } else {
+                localStorage.setItem('theme', 'dark');
+                toggleBtn.textContent = '☀️ Light';
             }
         });
-    </script>
 
+        const sections = document.querySelectorAll('.content-section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let current = 'about';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 160;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>
