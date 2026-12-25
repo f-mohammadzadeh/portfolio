@@ -67,12 +67,30 @@ a {
     position: sticky;
     top: 0;
     height: 100vh;
+    overflow-y: auto; /* فعال کردن اسکرول عمودی مستقل برای سایدبار */
+    gap: 24px;        /* حفظ فاصله بین بخش بالا و پایین هنگام اسکرول */
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-subtle) transparent;
     background-color: var(--bg-sidebar);
     border-right: 1px solid var(--border-subtle);
     padding: 44px 32px 32px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+}
+
+/* ظریف و هماهنگ کردن نوار اسکرول در مرورگرهای Chrome و Edge */
+.sticky-sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sticky-sidebar::-webkit-scrollbar-thumb {
+    background-color: var(--border-subtle);
+    border-radius: 999px;
+}
+
+.sticky-sidebar::-webkit-scrollbar-thumb:hover {
+    background-color: var(--accent);
 }
 
 .avatar-wrap {
